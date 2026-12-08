@@ -8,9 +8,10 @@
 Қазақстан және ТМД әзірлеушілері мен пайдаланушыларына арналған **AI модельдерінің API бағаларын салыстыру** және **ChatGPT, Claude, Google AI Gemini, SuperGrok ресми жазылымдарын 50 ел бойынша қарауға арналған** ашық дерекқор (JSON / CSV) мен Node.js / Python CLI құралы.
 
 > **Әр 6 сағат сайын автоматты жаңаратын интерактивті веб-нұсқа:**
-> - **Ресми AI жазылымдар матрицасы (50 ел, 18 тариф):** [rullm.org/kk/subscriptions/](https://rullm.org/kk/subscriptions/)
-> - **17 AI API шлюзін бір модель бойынша салыстыру және TTFT жылдамдығы:** [rullm.org/kk/prices/](https://rullm.org/kk/prices/)
-> - **Интерактивті токен калькуляторы және толық рейтинг:** [rullm.org/kk/](https://rullm.org/kk/)
+> - **AI API токендері мен жазылымдар калькуляторы (₸ / ₽):** [rullm.org/kk/calculator/](https://rullm.org/kk/calculator/?utm_source=github&utm_medium=prices-kz)
+> - **Ресми AI жазылымдар матрицасы (50 ел, 18 тариф):** [rullm.org/kk/subscriptions/](https://rullm.org/kk/subscriptions/?utm_source=github&utm_medium=prices-kz)
+> - **17 AI API шлюзін бір модель бойынша салыстыру және TTFT жылдамдығы:** [rullm.org/kk/prices/](https://rullm.org/kk/prices/?utm_source=github&utm_medium=prices-kz)
+> - **Қазақстанға арналған толық рейтинг (Kaspi / USDT / Binance Pay):** [rullm.org/kk/](https://rullm.org/kk/?utm_source=github&utm_medium=prices-kz)
 > - **Орыс тіліндегі нұсқа (Русский / РФ):** [`kasaraexp/ai-sravnenie-cen-modelej-i-podpisok-ru`](https://github.com/kasaraexp/ai-sravnenie-cen-modelej-i-podpisok-ru)
 
 ---
@@ -83,9 +84,14 @@
 
 ## 3. CLI құралын іске қосу (Node.js / Python)
 
-Қосымша кітапханалар мен API кілттер **қажет емес** (таза Node.js 18+ немесе Python 3.9+):
+Қосымша кітапханалар мен API кілттер **қажет емес** (таза Node.js 18+ / Python 3.9+ немесе `npx rullm-prices`):
 
 ```bash
+# npm арқылы бір командамен іске қосу:
+npx rullm-prices --subscriptions chatgpt
+npx rullm-prices --model deepseek
+
+# Немесе репозиторийді клондау:
 git clone https://github.com/kasaraexp/ai-baga-salystyru-zhane-resmi-zhazylymdar-kz.git
 cd ai-baga-salystyru-zhane-resmi-zhazylymdar-kz
 
@@ -115,7 +121,7 @@ python3 ai_price_viewer.py --model deepseek
 |---|---|
 | **AI модельдеріне шолу** | [GPT-6.2 Astra & Sol](https://rullm.org/kk/models/gpt-6-2-astra-sol/) • [Claude Opus 5.5](https://rullm.org/kk/models/claude-opus-5-5/) • [DeepSeek V4.1 Flash](https://rullm.org/kk/models/deepseek-v4-1-flash/) • [Gemini 4 Carbon/Hydrogen](https://rullm.org/kk/models/gemini-4-neon-carbon-hydrogen/) • [GLM-5.3 Coding](https://rullm.org/kk/models/glm-5-3-coding/) • [Seedream 5 / Seedance 2.5](https://rullm.org/kk/models/seedream-5-seedance-2-5-media/) |
 | **Шлюздерді бетпе-бет салыстыру** | [ProxyAPI vs Modelseed](https://rullm.org/kk/vs/proxyapi-vs-modelseed/) • [VseGPT vs Modelseed](https://rullm.org/kk/vs/vsegpt-vs-modelseed/) • [Polza.ai vs Modelseed](https://rullm.org/kk/vs/polza-vs-modelseed/) • [AITunnel vs Modelseed](https://rullm.org/kk/vs/aitunnel-vs-modelseed/) • [ProxyAPI vs VseGPT](https://rullm.org/kk/vs/proxyapi-vs-vsegpt/) • [Polza.ai vs RouterAI](https://rullm.org/kk/vs/polza-vs-routerai/) |
-| **Тәжірибелік нұсқаулықтар** | [Қазақстаннан AI API төлеу: KZT, Kaspi, USDT, Binance Pay](https://rullm.org/kk/guides/pay-ai-api-kazakhstan-kzt-usdt/) • [TTFT жылдамдық бенчмаркі 2026](https://rullm.org/kk/guides/ttft-speed-benchmark-2026/) • [Ең тиімді AI API шлюздері](https://rullm.org/kk/guides/best-value-api-gateways-2026/) • [Prompt Caching арқылы 90% үнемдеу](https://rullm.org/kk/guides/prompt-cache-coding-agents-savings/) • [LLM шлюз таңдау чек-листі](https://rullm.org/kk/guides/how-to-choose-llm-gateway-checklist/) |
+| **Тәжірибелік нұсқаулықтар** | [Токен калькуляторы ₸/₽](https://rullm.org/kk/calculator/?utm_source=github&utm_medium=prices-kz) • [Қазақстаннан AI API төлеу (Kaspi, Halyk, Freedom, USDT)](https://rullm.org/kk/guides/chatgpt-claude-ai-api-kazakhstan-kaspi-ru/?utm_source=github&utm_medium=prices-kz) • [OpenAI GPT, Claude, DeepSeek, Gemini бағасы](https://rullm.org/kk/guides/openai-claude-deepseek-api-prices-rub-2026/?utm_source=github&utm_medium=prices-kz) • [Тегін AI API бонустары](https://rullm.org/kk/guides/free-ai-api-bonuses-2026/?utm_source=github&utm_medium=prices-kz) • [n8n AI API баптау](https://rullm.org/kk/guides/n8n-ai-api-gateway-rub-setup/?utm_source=github&utm_medium=prices-kz) • [Open WebUI Docker орнату](https://rullm.org/kk/guides/open-webui-ai-api-ru-setup/?utm_source=github&utm_medium=prices-kz) • [Cline / Roo Code −90% кэш](https://rullm.org/kk/guides/cline-roo-code-api-gateway-ru/?utm_source=github&utm_medium=prices-kz) • [Фото/Видео API (Flux, Seedream 5, Kling, Veo)](https://rullm.org/kk/guides/multimodal-image-video-ai-api-prices-2026/?utm_source=github&utm_medium=prices-kz) • [TTFT бенчмарк](https://rullm.org/kk/guides/ttft-speed-benchmark-2026/?utm_source=github&utm_medium=prices-kz) |
 | **Жаңалықтар және каталог** | [AI нарығының жаңалықтары](https://rullm.org/kk/news/) • [ТМД AI API нарығы 2026 есебі](https://rullm.org/kk/news/cis-ai-api-market-rub-kzt-2026-report/) • [Рейтинг әдістемесі](https://rullm.org/kk/methodology/) • [Өз AI шлюзіңізді қосу](https://rullm.org/kk/submit/) |
 
 ---
